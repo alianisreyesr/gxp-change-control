@@ -5,12 +5,9 @@ from __future__ import annotations
 from typing import Annotated
 
 from fastapi import Path, Query
-from pydantic import AfterValidator, TypeAdapter
+from pydantic import AfterValidator
 
 from app.models import Status, _normalize_person, _validate_change_id_str
-
-# TypeAdapters so FastAPI path/query validation shares model rules exactly.
-_change_id_adapter = TypeAdapter(str)
 
 
 def _parse_change_id(value: str) -> str:
