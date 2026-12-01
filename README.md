@@ -4,7 +4,8 @@
 
 [![CI](https://github.com/alianisreyesr/gxp-change-control/actions/workflows/ci.yml/badge.svg)](https://github.com/alianisreyesr/gxp-change-control/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/alianisreyesr/gxp-change-control/actions/workflows/codeql.yml/badge.svg)](https://github.com/alianisreyesr/gxp-change-control/actions/workflows/codeql.yml)
-![Release](https://img.shields.io/badge/release-v1.0.0-2ea44f?style=flat)
+[![Release](https://img.shields.io/badge/release-v1.0.0-2ea44f?style=flat)](https://github.com/alianisreyesr/gxp-change-control/releases/tag/v1.0.0)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-0284c7?style=flat&logo=githubpages&logoColor=white)](https://alianisreyesr.github.io/gxp-change-control/)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat)
 
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat&logo=python&logoColor=white)
@@ -18,7 +19,7 @@
 
 *Controlled GxP-style change workflow: impact assessment, role-aware approvals and immutable activity history — full-stack prototype (synthetic data)*
 
-[Screenshots](#portfolio-preview) · [Quick start](#quick-start) · [Case study](docs/CASE_STUDY.md) · [Workflow](#controlled-workflow) · [API](#api-surface) · [Quality gates](#validation-and-quality-gates) · [Security](SECURITY.md)
+[**Live Demo**](https://alianisreyesr.github.io/gxp-change-control/) · [Screenshots](#portfolio-preview) · [Quick start](#quick-start) · [Case study](docs/CASE_STUDY.md) · [Workflow](#controlled-workflow) · [API](#api-surface) · [Quality gates](#validation-and-quality-gates) · [Security](SECURITY.md)
 
 </div>
 
