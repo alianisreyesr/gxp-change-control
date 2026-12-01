@@ -31,11 +31,18 @@
 
 ## Portfolio preview
 
-| Change queue | New controlled-change request |
-|---|---|
-| ![Synthetic change queue with priority and workflow status](docs/assets/dashboard.png) | ![Synthetic change request form](docs/assets/new-change.png) |
+<table width="100%">
+  <tr>
+    <td width="50%" align="center"><b>Change queue</b></td>
+    <td width="50%" align="center"><b>New controlled-change request</b></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/assets/dashboard.png" alt="Synthetic change queue with priority and workflow status" /></td>
+    <td width="50%"><img src="docs/assets/new-change.png" alt="Synthetic change request form" /></td>
+  </tr>
+</table>
 
-![Synthetic change detail with impact assessment and activity history](docs/assets/change-detail.png)
+<img src="docs/assets/change-detail.png" width="100%" alt="Synthetic change detail with impact assessment and activity history" />
 
 **[Watch the 60-second walkthrough](docs/assets/gxp-change-control-walkthrough.mp4)** · See the [case study](docs/CASE_STUDY.md) for the business problem, users, decisions, evidence, and production boundary.
 
