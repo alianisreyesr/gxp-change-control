@@ -1,4 +1,7 @@
+import { demoApi } from "../demoApi";
+
 const BASE = import.meta.env.VITE_API_URL ?? "/api";
+const DEMO_MODE = import.meta.env.VITE_DEMO_MODE === "true";
 const TOKEN_KEY = "gxp_access_token";
 const USER_KEY = "gxp_auth_user";
 
@@ -124,7 +127,7 @@ export function map422ToFields(body: unknown): Record<string, string[]> {
   return out;
 }
 
-export const api = {
+const liveApi = {
   sessionUser: storedUser,
   login: async (username: string, password: string) => {
     const result = await request<{ access_token: string; user: AuthUser }>("/auth/token", {
@@ -163,3 +166,5 @@ export const api = {
   activity: (id: string) => request<Activity[]>(`/changes/${id}/activity`),
   getSchema: (name: string) => request<Record<string, unknown>>(`/schemas/${name}`),
 };
+
+export const api = DEMO_MODE ? demoApi : liveApi;
